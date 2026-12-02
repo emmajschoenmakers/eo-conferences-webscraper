@@ -52,29 +52,6 @@
   - ghg
   url: https://www.elsevier.com/en-xs/events/conferences/all/remote-sensing-and-geoinformation
   deadline: '2026-04-24'
-- name: WMO-IG3IS Expert and User Consultation on Facility-Scale Methane and the Global Methane Forum 2027
-  start: 2027-04-29
-  end: 2027-04-30
-  city: Geneva
-  country: Switzerland
-  region: europe
-  topics:
-  - emissions
-  - methane
-  - ghg
-  url: https://ig3is.wmo.int/events/wmo-ig3is-expert-and-user-consultation-facility-scale-methane-and-global-methane-forum-joint-event
-  deadline: '2027-01-15'
-- name: WMO Global Methane Forum 2027
-  start: 2027-04-27
-  end: 2027-04-29
-  city: Geneva
-  country: Switzerland
-  region: europe
-  topics:
-  - emissions
-  - methane
-  - ghg
-  url: https://ig3is.wmo.int/events/wmo-ig3is-expert-and-user-consultation-facility-scale-methane-and-global-methane-forum-joint-event
 - name: Agentic AI for Earth Observation Workshop
   start: 2026-10-19
   end: 2026-10-21
@@ -218,6 +195,18 @@
   - ghg
   url: https://www.climatechange.ai/events/neurips2026
   deadline: '2026-08-29'
+- name: 'REO-2: 2nd Workshop on Advances in Representation Learning for Earth Observation
+    (NeurIPS 2026)'
+  start: 2026-12-12
+  end: 2026-12-12
+  city: Paris
+  country: France
+  region: europe
+  topics:
+  - eo
+  - ai
+  url: https://reo-workshop.org/2026/
+  deadline: '2026-09-02'
 - name: AMS 107th Annual Meeting
   start: 2027-01-10
   end: 2027-01-14
@@ -285,6 +274,19 @@
   url: https://events.ecmwf.int/event/576/
   type: training
   deadline: '2026-09-27'
+- name: WeatherGenerator Community Hackathon
+  start: 2027-01-26
+  end: 2027-01-28
+  city: Jena
+  country: Germany
+  region: europe
+  topics:
+  - ai
+  - eo
+  - ghg
+  url: https://weathergenerator.eu/WeatherGenerator-Community-Hackathon/
+  type: hackathon
+  deadline: '2026-11-01'
 - name: Formation EO AFRICA R&D Facility à Dakar
   start: 2027-02-01
   end: 2027-02-05
@@ -320,6 +322,28 @@
   - earth observation
   url: https://biz.knt.co.jp/ileaps2027/
   deadline: '2026-12-23'
+- name: '6th Space for Water Cycle and Hydrology Workshop: HYDROSPACE 2027'
+  start: 2027-03-01
+  end: 2027-03-05
+  city: Toulouse
+  country: France
+  region: europe
+  topics:
+  - eo
+  url: https://eo4society.esa.int/event/hydrospace-2027/
+  deadline: '2026-11-03'
+- name: ESA XR Hackathon 2027
+  start: 2027-03-01
+  end: 2027-04-30
+  city: Noordwijk
+  country: Netherlands
+  region: europe
+  topics:
+  - eo
+  - ai
+  url: https://xr.esa.int/hackathon/
+  type: hackathon
+  deadline: '2027-02-25'
 - name: Methane Mitigation Europe Summit 2027
   start: 2027-03-16
   end: 2027-03-18
@@ -366,6 +390,30 @@
   - ghg
   url: https://biomass-science-validation2027.esa.int/
   deadline: '2026-12-31'
+- name: WMO Global Methane Forum 2027
+  start: 2027-04-27
+  end: 2027-04-29
+  city: Geneva
+  country: Switzerland
+  region: europe
+  topics:
+  - emissions
+  - methane
+  - ghg
+  url: https://ig3is.wmo.int/events/wmo-ig3is-expert-and-user-consultation-facility-scale-methane-and-global-methane-forum-joint-event
+- name: WMO-IG3IS Expert and User Consultation on Facility-Scale Methane and the Global
+    Methane Forum 2027
+  start: 2027-04-29
+  end: 2027-04-30
+  city: Geneva
+  country: Switzerland
+  region: europe
+  topics:
+  - emissions
+  - methane
+  - ghg
+  url: https://ig3is.wmo.int/events/wmo-ig3is-expert-and-user-consultation-facility-scale-methane-and-global-methane-forum-joint-event
+  deadline: '2027-01-15'
 - name: 'Methane Mitigation: Technology & Innovation World Summit 2027'
   start: 2027-06-08
   end: 2027-06-10
