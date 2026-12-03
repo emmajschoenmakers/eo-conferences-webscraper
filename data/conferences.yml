@@ -52,17 +52,6 @@
   - ghg
   url: https://www.elsevier.com/en-xs/events/conferences/all/remote-sensing-and-geoinformation
   deadline: '2026-04-24'
-- name: Agentic AI for Earth Observation Workshop
-  start: 2026-10-19
-  end: 2026-10-21
-  city: Berlin
-  country: Germany
-  region: europe
-  topics:
-  - eo
-  - ai
-  url: https://agentic-eo.berlin/
-  deadline: '2026-07-31'
 - name: 2026 Workshop on Machine Learning for Land and Hydrology
   start: 2026-11-03
   end: 2026-11-05
@@ -322,16 +311,6 @@
   - earth observation
   url: https://biz.knt.co.jp/ileaps2027/
   deadline: '2026-12-23'
-- name: '6th Space for Water Cycle and Hydrology Workshop: HYDROSPACE 2027'
-  start: 2027-03-01
-  end: 2027-03-05
-  city: Toulouse
-  country: France
-  region: europe
-  topics:
-  - eo
-  url: https://eo4society.esa.int/event/hydrospace-2027/
-  deadline: '2026-11-03'
 - name: ESA XR Hackathon 2027
   start: 2027-03-01
   end: 2027-04-30
