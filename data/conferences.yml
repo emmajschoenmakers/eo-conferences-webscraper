@@ -218,6 +218,7 @@
   - eo
   - emissions
   url: https://eo4society.esa.int/events/
+  deadline: '2026-12-20'
 - name: 'ECMWF Training Course: Data Assimilation & Machine Learning'
   start: 2027-01-11
   end: 2027-01-15
