@@ -83,7 +83,7 @@ function Index() {
         ) : (
           <div className="absolute inset-0 -z-20 bg-primary" aria-hidden="true" />
         )}
-        
+        <div className="hero-scrim absolute inset-0 -z-10" aria-hidden="true" />
 
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
           <p className="inline-block rounded-full bg-chartreuse px-3 py-1 text-xs font-semibold tracking-wide text-chartreuse-foreground">
