@@ -31,7 +31,7 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "Conference & Events Webscraper : Emissions & EO" },
       { name: "description", content: "Upcoming conferences, hackathons, and training courses on Earth Observation, greenhouse gases, methane, emissions, and ML/AI." },
-      { property: "og:title", content: "Methane Events Board" },
+      { property: "og:title", content: "Methane Events Hub" },
       { property: "og:description", content: "Upcoming conferences, hackathons, and training courses on Earth Observation, greenhouse gases, methane, emissions, and ML/AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -90,7 +90,7 @@ function Index() {
             Europe focus · Major events worldwide
           </p>
           <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-[1.08] tracking-tight text-hero-ink sm:text-6xl">
-            Methane Events Board
+            Methane Events Hub
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-hero-muted sm:text-lg">
             Upcoming conferences, hackathons, and training courses on Earth Observation, greenhouse gases,
