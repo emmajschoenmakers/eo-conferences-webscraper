@@ -60,3 +60,7 @@ GITHUB_PAGES=true bun run build:pages
 ```
 
 The result is written to `dist/client`, with `index.html` files for the Events, Calendar, Map and About pages. The build uses `/eo-conferences-webscraper/` as its URL prefix so assets and navigation work at the repository's GitHub Pages address.
+
+## Credits
+
+Built by E. Schoenmakers with Claude backend and Lovable frontend. 
