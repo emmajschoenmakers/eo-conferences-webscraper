@@ -16,7 +16,8 @@ export default defineConfig({
   // The Lovable preview stays at /; GitHub Pages serves this repository below
   // /eo-conferences-webscraper/. Both asset URLs and router links use this base.
   vite: { base: isGitHubPages ? `${repositoryBasePath}/` : "/" },
-  ...(isGitHubPages ? { nitro: { preset: "static" } } : {}),
+  // GitHub Pages needs plain HTML files only, so its build skips the server bundle.
+  ...(isGitHubPages ? { nitro: false as const } : {}),
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
